@@ -30,4 +30,4 @@ dhat-heap.json
 data/timings.json
 
 # Direnv
-.direnv
+.direnv/*
