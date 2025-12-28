@@ -53,6 +53,7 @@
                 rustc
                 rustfmt
                 aoc-cli
+                rust-analyzer
 
             ];
         };
